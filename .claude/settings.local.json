@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /c/Users/26938/Desktop/nanoGPT/data/ 2>/dev/null || ls -la /mnt/c/Users/26938/Desktop/nanoGPT/data/ 2>/dev/null || echo \"data directory not found\")",
+      "Read(//mnt/c/Users/26938/Desktop/nanoGPT/**)",
+      "Bash(ls -la /c/Users/26938/Desktop/nanoGPT/nanoGPT/data/ 2>/dev/null || ls -la /mnt/c/Users/26938/Desktop/nanoGPT/nanoGPT/data/ 2>/dev/null || echo \"nanoGPT/data directory not found\")",
+      "Read(//mnt/c/Users/26938/Desktop/nanoGPT/nanoGPT/**)",
+      "Bash(python data/shakespeare/prepare.py)",
+      "Bash(pip install *)"
+    ]
+  }
+}
